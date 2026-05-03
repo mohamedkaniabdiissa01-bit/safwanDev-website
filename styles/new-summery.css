@@ -1,0 +1,354 @@
+ .thumbnail{
+  width:100%;
+ }
+ .div-thumbnail{
+
+ }
+ .channel-profile{
+  width:50px;
+  display:inline-block;
+  vertical-align:top;
+  
+ }
+ .image-profile{
+  width:50px;
+  border-radius:25px;
+ }
+ .vedio-title{
+  width:240px;
+  display:inline-block;
+  margin-left:12px;
+
+ }
+ .talking,.marques,.three-views{
+  margin-top:0px;
+  margin-bottom:0px;
+  font-family:arial;
+  font-size:15px;
+  font-weight:bold;
+  line-height:25px;
+ }
+ .marques,.three-views{
+  color:rgb(192, 192, 192);
+
+ }
+ .channel-profile-grid{
+  display:grid;
+  grid-template-columns:40px 1fr;
+ }
+
+
+.thumbnail-two{
+ width:100%;
+  
+}
+.div-thumbnail-two{
+  
+  
+}
+.channel-profile-two{
+  width:50px;
+  display:inline-block;
+  vertical-align:top;
+
+}
+.image-two{
+  width:50px;
+  border-radius:25px;
+}
+.vedio-title-two{
+  width:290px;
+  display:inline-block;
+  margin-left:10px;
+}
+.try,.markpilar,.four-views{
+  margin-top:0px;
+  margin-bottom:0px;
+  font-family:arial;
+  font-size:14px;
+  font-weight:bold;
+  line-height:25px;
+
+}
+.markpilar,.four-views{
+  color:rgb(190, 188, 188);
+}
+.vedio-title-grid{
+  display:grid;
+  grid-template-columns:50px 1fr;
+}
+.thumbnail-three{
+width:100%;
+}
+.div-thumbnail-three{
+
+}
+.channel-profile-three{
+  width:50px;
+  display:inline-block;
+  vertical-align:top;
+  
+}
+.image-three{
+  width:50px;
+  border-radius:25px;
+  
+}
+.vedio-title-three{
+  width:280px;
+  display:inline-block;
+  margin-left:10px;
+}
+.crazy,.sniper,.five-views{
+  margin-top:0px;
+  margin-bottom:0px;
+  font-family:arial;
+  font-size:14px;
+  font-weight:bold;
+  line-height:25px;
+
+}
+.sniper,.five-views{
+ color:rgb(204, 201, 201);
+}
+.vedio-title-three-grid{
+  display:grid;
+  grid-template-columns:50px 1fr;
+}
+.vedio-new-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr 1fr;
+  column-gap:18px;
+  row-gap:50px;
+}
+
+@media (max-width:75px){
+  .vedio-new-grid{
+    grid-template-columns:1fr 1fr;
+  }
+}
+
+
+
+@media (max-width:751px) and (min-width:999px){
+  .vedio-new-grid{
+    grid-template-columns:1fr 1fr 1fr;
+  }
+}
+
+
+
+@media (min-width:1000px){
+  .vedio-new-grid{
+    grid-template-columns:1fr 1fr 1fr 1fr;
+  }
+}
+
+ body{
+  margin:0px;
+  padding-top:90px;
+  padding-left:98px;
+  padding-right:24px;
+  background-color:rgb(226, 225, 225);
+}
+.flexbox-practise{
+display:flex;
+flex-direction:row;
+height:65px;
+flex:1;
+justify-content:space-between;
+
+position:fixed;
+top:0px;
+bottom:0px;
+left:0px;
+right:0px;
+background-color:white;
+border-bottom-width:1px;
+border-bottom-style:solid;
+border-bottom-color:rgb(196, 196, 196);
+
+}
+.sidebar{
+  position:fixed;
+  background-color:rgb(250, 249, 249);
+  bottom:0px;
+  left:0px;
+  top:65px;
+  width:72px;
+  z-index:100;
+  
+}
+.sidebar-link{
+height:78px;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+}
+.sidebar-link:hover{
+  background-color:rgb(215, 214, 214);
+}
+
+.sidebar-link img{
+  height:24px;
+  margin-bottom:2px;
+}
+.sidebar-link div{
+ 
+ font-size:10px;
+ font-family:arial;
+ 
+}
+
+.left-section{
+  width:160px;
+  
+  display:flex;
+  align-items:center;
+}
+.humbarg-menu{
+  height:20px;
+  margin-left:10px;
+  margin-right:10px;
+}
+.youtube-logo{
+  height:25px;
+  
+}
+.middle-section{
+  flex:1;
+  
+  max-width:550px;
+  
+  display:flex;
+  align-items:center;
+  margin-left:50px;
+  
+  
+}
+.search-bar{
+  height:40px;
+  flex:1;
+
+  border-width:1px;
+  border-style:solid;
+  border-color:rgb(244, 237, 237);
+  font-size:18px;
+  padding-left:5px;
+  border-radius:3px;
+  box-shadow:inset 1px 2px 3px rgba(0, 0, 0, 0.05);
+  width:0px;
+}
+.serac-bar::placeholder{
+  font-family:arial;
+  font-weight:bold;
+
+}
+
+
+.search-icon{
+height:20px;
+margin-top:4px;
+}
+.search-icon-button{
+margin-right:10px;
+margin-left:-1px;
+width:60px;
+height:45px;
+border:none;
+background-color:rgb(240, 237, 237);
+border-color:rgb(241, 236, 236);
+border-style:solid;
+
+}
+.voice-icon{
+height:25px;
+
+}
+.voice-icon-button{
+  width:45px;
+  height:45px;
+  border:none;
+  background-color:rgb(235, 232, 232);
+  border-color:rgb(250, 247, 247);
+  border-width:1px;
+  border-style:solid;
+  border-radius:20px;
+  
+}
+.right-section{
+  width:200px;
+
+  margin-right:20px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-shrink:0px;
+
+}
+.upload-icon{
+  height:24px;
+}
+.youtube-two-icon{
+  height:24px;
+}
+.notification-icon{
+  height:24px;
+}
+.teacher-icon{
+  height:32px;
+  border-radius:16px;
+}
+.search-icon-button,.voice-icon-button{
+  position:relative;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+.search-icon-button .tooltip,.voice-icon-button .tooltip {
+  position:absolute;
+  bottom:-35px;
+  background-color:grey;
+  padding: 4px 9px 4px 9px;
+  border-radius:3px;
+  font-family:arial;
+  font-size:12px;
+  color:white;
+  opacity:0;
+  transition:opacity 0.15s;
+  pointer-events:none;
+  white-space:nowrap;
+  
+
+}
+.search-icon-button:hover .tooltip, .voice-icon-button:hover .tooltip{
+  opacity:1;
+}
+.upload-T, .youtube-apps, .notification-k{
+  position:relative;
+  display:flex;
+  justify-content:center;
+  
+}
+.upload-T .tooltip, .youtube-apps .tooltip, .notification-k .tooltip{
+  position:absolute;
+  bottom:-40px;
+  background-color:grey;
+  padding-top:4px;
+  padding-bottom:4px;
+  padding-left:8px;
+  padding-right:8px;
+  border-radius:3px;
+  font-family:arial;
+  font-size:12px;
+  color:white;
+  opacity:0;
+  transition:opacity 0.15s;
+  pointer-events:none;
+  white-space:nowrap;
+
+}
+.upload-T:hover .tooltip, .youtube-apps:hover .tooltip, .notification-k:hover .tooltip{
+  opacity:1;
+}

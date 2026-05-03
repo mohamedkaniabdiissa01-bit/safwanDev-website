@@ -1,0 +1,133 @@
+ body{
+  height:3000px;
+  padding-bottom:1px;
+  
+}
+.position-right{
+  
+  background-color:black;
+  color:white;
+  position:fixed;
+  bottom:20px;
+  right:20px;
+}
+.sidebar{
+ position:fixed; 
+ right:10px;
+ background-color:green;
+ color:white;
+ height:200px;
+ width:100px;
+}
+.entire-page{
+  position:fixed;
+  top:300px;
+  bottom:200px;
+  left:0px;
+  right:0px;
+  background-color:black;
+  color:white;
+
+}
+.header{
+  display:flex;
+  flex-direction:row;
+  align-items:center;
+  background-color:rgb(250, 248, 248);
+  position:fixed;
+  top:0px;
+  left:40px;
+  padding-left:0;
+  width:900px;
+  padding-left:50px;
+  
+}
+.fourteen{
+  color:red;
+  display:flex;
+  align-items:start;
+  font-weight:bold;
+  font-family:arial;
+  margin-right:20px;
+}
+.left-section{
+  width:60px;
+
+  
+}
+.image{
+  width:30px;;
+  border-radius:40px;
+  
+}
+.middle-section{
+  width:300px;
+  flex:1;
+}
+.oliver-p{
+ font-family:arial;
+ font-weight:bold;
+ font-size:15px; 
+}
+.right-section{
+  width:200px; 
+  display:flex;
+  position:fixed;
+  right:800px;
+  justify-content:space-between;
+}
+.first-button{
+  background-color:rgb(16, 109, 239);
+  color:white;
+  padding-right:15px;
+  padding-left:15px;
+  padding-top:8px;
+  padding-bottom:8px;
+  border:none;
+  font-family:arial;
+ font-weight:bold;
+ font-size:12px;
+ border-radius:5px;
+
+}
+.second-button{
+  background-color:rgb(207, 202, 202);
+  border:none;
+  padding-right:15px;
+  padding-left:15px;
+  padding-top:8px;
+  padding-bottom:8px;
+ font-family:arial;
+ font-weight:bold;
+ font-size:15px;
+ margin-left:5px;
+ border-radius:5px;
+
+}
+.mknai{
+  display:flex;
+  flex-direction:row;
+  position:fixed;
+  left:0px;
+  bottom:0px;
+  top:40px;
+  
+}
+.m-ni{
+  
+
+  width:100px;
+  background-color:rgb(83, 83, 83);
+  
+}
+.k-n{
+  width:250px;
+  background-color:green;
+  
+}
+.flower{
+  width:100px;
+  border-radius:50px;
+  
+  
+}

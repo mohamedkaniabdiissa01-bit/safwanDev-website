@@ -1,0 +1,121 @@
+
+  .image-space{
+    margin-bottom:10px;
+    position:relative;
+
+  }
+   .vedio-time{
+    position:absolute;
+    background-color:black;
+    color:white;
+    padding: 4px 8px 4px 8px;
+    right:2px;
+    bottom:8px;
+    font-family:arial;
+    font-size:12px;
+    cursor:pointer;
+   }
+   
+   .thumb-2{
+    width:100%;
+  
+   }
+   .div-thumb{
+    
+   }
+  .vedio-profile{
+  width:40px;
+  display:inline-block;
+  vertical-align:top;
+  
+  }
+  .laugh{
+  width:250px;
+  display:inline-block;
+  
+  
+  }
+   .channel-image{
+   width:100%;
+   border-radius:60px;
+
+   }
+  
+   .laugh-grid{
+    display:grid;
+    grid-template-columns:40px 1fr;
+   }
+   .zidani-image{
+    width:100%; 
+    
+
+
+   }
+
+   .div-zidani2{
+    
+  
+    
+   }
+   .usame{
+    width:50px;
+    display:inline-block;
+    vertical-align:top;
+    
+   }
+   .man{
+    width:240px;
+    display:inline-block;
+    
+   }
+   .boss{
+    width:30px;
+    border-radius:80px;
+   }
+   .simple{
+  font-weight:bold;
+  font-size:15px;
+  margin-bottom:16px;
+   }
+   .usame-grid{
+    display:grid;
+    grid-template-columns:40px 1fr;
+   }
+   .vedios-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr 1fr;
+    column-gap:20px;
+    row-gap:40px;
+   }
+
+
+
+
+
+
+
+   .try{
+    font-weight:bold;
+    font-size:15px;
+    margin-bottom:16px;
+   }
+
+
+  .mark{
+    color:grey;
+    font-size:13px;
+  }
+  .views{
+    color:grey;
+    line-height:28px;
+  }
+
+
+  .veritasium{
+   color:grey;
+   font-size:13px; 
+  }
+  .month{
+   color:grey;
+  line-height:28px;
+  }
